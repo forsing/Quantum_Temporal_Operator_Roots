@@ -50,9 +50,9 @@ np.random.seed(39)
 
 
 FILES = (
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4744_k103.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4744_k103_loto_2994.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4744_k103_loto_plus_1750.csv"),
+    Path("/data/loto7_4744_k103.csv"),
+    Path("/data/loto7_4744_k103_loto_2994.csv"),
+    Path("/data/loto7_4744_k103_loto_plus_1750.csv"),
 )
 
 
@@ -2714,17 +2714,17 @@ Coherent Interference | Exact Global MAP
 loto7_4744_k103.csv
 VALIDACIJA | NLL 16.54883988
 TEST       | NLL 16.55203037
-NEXT       | 05 06 07 28 29 37 39
+NEXT       | 05 x 07 y 29 z 39
 
 loto7_4744_k103_loto_2994.csv
 VALIDACIJA | NLL 16.54743336
 TEST       | NLL 16.54786639
-NEXT       | 02 08 10 13 15 34 39
+NEXT       | 02 x 10 y 15 z 39
 
 loto7_4744_k103_loto_plus_1750.csv
 VALIDACIJA | NLL 16.54984306
 TEST       | NLL 16.54942174
-NEXT       | 01 02 04 28 30 34 38
+NEXT       | 01 x 04 y 30 z 38
 
 ==================================================================
 """
